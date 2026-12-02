@@ -45,6 +45,7 @@ In practice these are used interchangeably. The goal is the same: be the source 
 ### Free Tools & Utilities
 
 - [AI Visibility Checker](https://fixaeo.com/ai-visibility-checker/) — Score your brand across AI engines, free.
+- [AnswerSignal](https://answersignal.io/) — Checks a SaaS homepage against seven answer-engine readiness criteria and shows the page evidence behind each result.
 - [llms.txt Generator](https://fixaeo.com/llms-txt-generator/) — Generate a spec-compliant `llms.txt`.
 - [Schema Generator](https://fixaeo.com/schema-generator/) — Build valid JSON-LD structured data.
 - [llms-txt-gen](https://github.com/NitishSamurai/llms-txt-gen) — Open-source CLI that generates a starter `llms.txt` from your sitemap.
