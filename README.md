@@ -40,6 +40,7 @@ In practice these are used interchangeably. The goal is the same: be the source 
 - [Otterly.ai](https://otterly.ai) — AI search monitoring and GEO audits.
 - [Rankscale](https://rankscale.ai) — Track and deeply analyze visibility across AI search engines.
 - [RadarKit](https://radarkit.ai) — AI search tracking and content optimization.
+- [Fenn.sh](https://fenn.sh) — AI answer-engine visibility and competitor tracking for local and service businesses, with a ranked website fix list.
 - [AEO Engine](https://aeoengine.ai) — Agency focused on winning brands AI citations.
 
 ### Free Tools & Utilities
