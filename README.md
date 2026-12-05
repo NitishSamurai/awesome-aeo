@@ -46,6 +46,7 @@ In practice these are used interchangeably. The goal is the same: be the source 
 
 - [AI Visibility Checker](https://fixaeo.com/ai-visibility-checker/) — Score your brand across AI engines, free.
 - [llms.txt Generator](https://fixaeo.com/llms-txt-generator/) — Generate a spec-compliant `llms.txt`.
+- [Rovae AI referral setup and source checker](https://www.rovae.in/resources/ai-referral-tracking-setup) — Free browser-based source checker with a GA4 walkthrough, source-review CSV and QA-exclusion checklist.
 - [Schema Generator](https://fixaeo.com/schema-generator/) — Build valid JSON-LD structured data.
 - [llms-txt-gen](https://github.com/NitishSamurai/llms-txt-gen) — Open-source CLI that generates a starter `llms.txt` from your sitemap.
 
