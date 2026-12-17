@@ -44,6 +44,7 @@ In practice these are used interchangeably. The goal is the same: be the source 
 
 ### Free Tools & Utilities
 
+- [AEO Inspector](https://aeoinspector.com/for-agencies) — Checks AI crawler access and text visible without JavaScript across up to 10 pages. Agencies can turn the findings into a one-page client assessment.
 - [AI Visibility Checker](https://fixaeo.com/ai-visibility-checker/) — Score your brand across AI engines, free.
 - [llms.txt Generator](https://fixaeo.com/llms-txt-generator/) — Generate a spec-compliant `llms.txt`.
 - [Schema Generator](https://fixaeo.com/schema-generator/) — Build valid JSON-LD structured data.
