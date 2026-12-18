@@ -34,6 +34,7 @@ In practice these are used interchangeably. The goal is the same: be the source 
 
 ### AI Visibility & Rank Tracking
 
+- [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — $29 one-time lifetime launch licence (regular $79); desktop app for tracking AI brand mentions and citations with your own API keys and separate provider usage costs.
 - [FixAEO](https://fixaeo.com) — Tracks how your brand appears across 8 AI engines (ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek, Copilot, Google AI Overviews), plus 19 free tools and concrete, actionable fixes.
 - [Profound](https://tryprofound.com) — Enterprise AI brand-visibility and answer analytics.
 - [Peec AI](https://peec.ai) — AI search analytics for marketing teams.
